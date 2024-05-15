@@ -6,7 +6,7 @@ Este proyecto consiste en un servidor Node.js que se inicia en el puerto 9090 qu
 # 2.Estructura del servidor 
 El servidor de crea utilizando 'http.createServer', que maneja las solicitudes entrantes y las rutas hacia los archivos estáticos y dinámicos
 
-## 2..1Manejo de archivos estáticos
+## 2.1.Manejo de archivos estáticos
 El servidor sirve archivos estáticos como HTML, CSS, imágenes., determinados mediante la extensión de archivo para servir las respuestas correctamente.
 
 ## 2.2.Rutas y redireccionamiento.
