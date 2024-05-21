@@ -4,6 +4,7 @@ Por otro lado en la parte superior derecha tenemos un menú desplegable haciendo
 
 # Servidor web
 El servidor web se implementa utilizando el módulo HTTP de Node.js y se encarga de manejar las solicitudes de los clientes, autenticar a los usuarios, gestionar las sesiones, y servir los archivos HTML y otros recursos estáticos. La lógica del negocio, como la gestión de usuarios y carritos de compras, se implementa mediante la lectura y escritura en un archivo JSON que actúa como una base de datos simple.
+Para arrancar el servidor utilice en el terminal node tienda2.js
 
 # Arquitectura de la página web
 ## 1. Servidor HTTP
