@@ -14,7 +14,7 @@ El proyecto consta de los siguientes archivos y carpetas principales:
 
 # Funcionamiento
 ## Servidor
-El servidor se incia en el puerto 3000
+El servidor cuyo script se llama server.js se incia en el puerto 3000.
 
 Se utilizan Express para gestionar las rutas web y Socket.IO para manejar las comunicaciones en tiempo real.Se crea un servidor HTTP y se configura para servir archivos estáticos desde una carpeta específica. El servidor envía un archivo HTML al cliente cuando este accede a la raíz del servidor. Cuando un usuario se conecta, se le envía un mensaje de bienvenida. Se notifican a los demás usuarios sobre la nueva conexión. El servidor maneja los mensajes enviados por los usuarios, reenviándolos a todos los clientes conectados. Se manejan comandos especiales que el usuario puede enviar, como obtener ayuda o la lista de usuarios conectados. El servidor registra cuando un usuario se desconecta y puede realizar acciones en consecuencia.
 
