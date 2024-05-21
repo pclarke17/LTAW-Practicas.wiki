@@ -16,6 +16,6 @@ El servidor maneja diferentes rutas y redirige las solicitudes de los archivos c
 El servidor maneja errores como el 404 cuando no se encuentra un archivo solicitado, devolviendo una página de error personalizada.
 
 # 3.Página de inicio y productos
-La página de inicio muestra una lista de productos disponibles en la tienda, cada uno con su imagen, nombre y precio. Los detalles de cada producto están vinculados a páginas HTML individuales.
+La página de inicio muestra una lista de productos disponibles en la tienda, cada uno con su imagen, nombre y precio. Los detalles de cada producto están vinculados a páginas HTML individuales, que para acceder a ella el usuario deberá hacer click sobre la imagen de cada producto.
 ## Estilo CSS
 Se aplican estilos CSS para dar formato y estilo a la página. Esto incluye estilos generales para el cuerpo y encabezados, así como estilos específicos para los productos y página de inicio.
