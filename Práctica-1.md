@@ -1,5 +1,5 @@
 # 1.Descripción del proyecto
-Este proyecto consiste en un servidor Node.js que se inicia en el puerto 9090 que sirve como backend para una tienda en línea de bolsos hechos a mano. Utilizando el módulo http para crear un servidor HTTP y el módulo fs para leer archivos del sistema utilizando el módulo path para manipular rutas de archivo y servir contenido estático.
+Este proyecto consiste en un servidor tienda.js que se inicia en el puerto 9090 que sirve como backend para una tienda en línea de bolsos hechos a mano. Utilizando el módulo http para crear un servidor HTTP y el módulo fs para leer archivos del sistema utilizando el módulo path para manipular rutas de archivo y servir contenido estático.
 
 
 
