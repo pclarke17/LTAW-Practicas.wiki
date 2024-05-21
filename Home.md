@@ -4,7 +4,8 @@
 
 ### – Índice:
 Para acceder a la wiki de cada una de las prácticas, estas se encuentran en las distintas páginas de esta wiki.
-Para acceder a los archivos de las prácticas, estos se encuentran en los enlaces
+
+Para acceder a los archivos de las prácticas, estos se encuentran en los enlaces de la documentación
 
 
 – Mi nombre es Pablo y estudio una carrera de ingeniería 
