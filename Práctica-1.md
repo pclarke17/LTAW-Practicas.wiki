@@ -4,16 +4,14 @@ Este proyecto consiste en un servidor tienda.js que se inicia en el puerto 9090 
 
 
 # 2.Estructura del servidor 
-El servidor de crea utilizando 'http.createServer', que maneja las solicitudes entrantes y las rutas hacia los archivos estáticos y dinámicos
+El servidor se crea utilizando 'http.createServer', que maneja las solicitudes entrantes y las rutas hacia los archivos estáticos y dinámicos
 
 ## 2.1.Manejo de archivos estáticos
 El servidor sirve archivos estáticos como HTML, CSS, imágenes., determinados mediante la extensión de archivo para servir las respuestas correctamente.
 
 ## 2.2.Rutas y redireccionamiento.
-El servidor maneja diferentes rutas y redirige las solicitudes de los archivos correspondiente como por ejemplo, la solicitud '/productos/producto1.hrml' se redirigen al archivo HTML correspondiente.
+El servidor maneja diferentes rutas y redirige las solicitudes de los archivos correspondiente como por ejemplo, la solicitud '/productos/producto1.html' se redirigen al archivo HTML correspondiente.
 
-## 2.3.Errores y manejo de errores
-El servidor maneja errores como el 404 cuando no se encuentra un archivo solicitado, devolviendo una página de error personalizada.
 
 # 3.Página de inicio y productos
 La página de inicio muestra una lista de productos disponibles en la tienda, cada uno con su imagen, nombre y precio. Los detalles de cada producto están vinculados a páginas HTML individuales, que para acceder a ella el usuario deberá hacer click sobre la imagen de cada producto.
