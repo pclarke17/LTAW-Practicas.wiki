@@ -1,7 +1,7 @@
 ## Documentación
 
 - Práctica 1:
-- Práctica 2:
+- Práctica 2: https://github.com/pclarke17/LTAW-Practicas/wiki/Pr%C3%A1ctica-2
 - Práctica 3:
 - Práctica 4:
 - Práctica 5:
