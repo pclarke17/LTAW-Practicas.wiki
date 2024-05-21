@@ -1,15 +1,26 @@
-**Por hacer**
 
-– Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 
-– Índice de contenido: Enlaces a las diferentes secciones de la página principal
 
-– Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 
-– Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
+### – Índice:
+Práctica 1
+Práctica 2 
+Práctica 3 
+Práctica 4 
 
-– Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 
-– Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
+– Mi nombre es Pablo y estudio una carrera de ingeniería 
 
-– Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+– El equipo que estoy usando para la realización de las prácticas: 
+Es un MacBook Air de 2020, dotado de un chip M1 de Apple
+
+ - CPU de 8 núcleos con 4 núcleos de rendimiento y 4 de eficiencia
+
+ - GPU de 7 núcleos
+
+ - Neural Engine de 16 núcleos
+ - 8 GB de memoria unificada
+ - SSD de 256 GB
+
+
+– Licencia: licencia libre CC-By-SA
