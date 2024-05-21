@@ -9,7 +9,7 @@ El proyecto consta de los siguientes archivos y carpetas principales:
   - public/: Carpeta que contiene los archivos estáticos servidos al cliente.
 
   - public.html: Página HTML principal del cliente.
-  - style.css: Archivo CSS para estilos (no incluido en el código original, pero puede agregarse).
+  - style.css: Archivo CSS para estilos.
   - script.js: Archivo JavaScript que maneja la interacción del cliente con el servidor mediante Socket.IO.
 
 # Funcionamiento
